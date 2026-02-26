@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d541237ccd2408ab6c1fbac43d2f111, type: 3}
+  m_Name: EnemyCarConfig
+  m_EditorClassIdentifier: 
+  carPrefab: {fileID: 5669819511035421784, guid: 458784de198ec934db4ff33fc441cef1, type: 3}
+  spawnChance: 0.508
+  yOffsetAbovePlatform: 0.62
+  horizontalSpread: 2
